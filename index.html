@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IMRAA shop demo</title>
+<meta name="description" content="IMRAA, marque de vêtements authentiques et intemporels.">
+<link rel="icon" href="images/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&family=Italiana&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="strip" style="background:#e0891f;color:#fff">Démo · Demo: design preview, orders are not sent</div>
+<div class="strip" data-t="strip"></div>
+<header class="top">
+  <button class="icon menu-btn" id="menuBtn" aria-label="Menu"><span></span><span></span></button>
+  <nav class="nav" id="nav">
+    <a href="#home" data-t="nav_home"></a>
+    <a href="#shop" data-t="nav_shop"></a>
+    <a href="#shop-dresses" data-t="nav_dresses"></a>
+    <a href="#shop-shirts" data-t="nav_shirts"></a>
+    <a href="#shop-sets" data-t="nav_sets"></a>
+    <a href="#about" data-t="nav_about"></a>
+  </nav>
+  <a href="#home" class="logo" aria-label="IMRAA">IMRAA</a>
+  <div class="tools">
+    <button class="lang" id="langBtn">EN</button>
+    <button class="icon cart-btn" id="cartBtn" aria-label="Panier">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      <span class="count" id="cartCount">0</span>
+    </button>
+  </div>
+</header>
+<main id="view"></main>
+<footer class="foot">
+  <div class="logo small">IMRAA</div>
+  <p data-t="foot_line"></p>
+  <p class="social"><a id="igLink" target="_blank" rel="noopener">Instagram</a> · <a id="fbLink" target="_blank" rel="noopener">Facebook</a></p>
+  <p class="fine">© <span id="year"></span> IMRAA</p>
+</footer>
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-in">
+    <div class="drawer-head"><h3 data-t="cart"></h3><button class="icon" id="closeCart" aria-label="Fermer">×</button></div>
+    <div id="cartBody"></div>
+  </div>
+</aside>
+<div class="shade" id="shade"></div>
+<div class="toast" id="toast"></div>
+<script>window.IMRAA_DEMO = 1</script>
+<script src="app.js"></script>
+</body>
+</html>
