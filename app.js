@@ -77,7 +77,7 @@ const V = {
   },
   about() {
     return `<div class="page-title fade"><div class="kicker">IMRAA</div><h1>${t('about_t')}</h1></div><div class="about fade"><p>${esc(CAT.shop['about_' + L])}</p>
-      <div class="sig">IMRAA</div><p style="font-size:18px;margin-top:20px">“${esc(CAT.shop['tagline_' + L])}”</p>
+      <img class="sig-logo" src="logo.svg" alt="IMRAA"><p style="font-size:18px;margin-top:20px">“${esc(CAT.shop['tagline_' + L])}”</p>
       <div style="margin-top:36px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap"><a class="btn" href="#shop">${t('shop_now')}</a><a class="btn ghost" target="_blank" rel="noopener" href="${esc(CAT.shop.instagram)}">Instagram</a></div></div>`;
   },
   checkout() {
